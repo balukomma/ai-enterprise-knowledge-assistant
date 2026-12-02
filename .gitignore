@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+__pycache__/
+chroma_data/
+.pytest_cache/
+dist/
+build/
+*.pyc
+*.pyo
+.vscode/

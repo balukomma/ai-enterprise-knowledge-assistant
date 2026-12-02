@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    env_file: .env
+    ports: ["8000:8000"]
+    volumes: ["rag_data:/app/chroma_data"]
+  frontend:
+    build: ./frontend
+    ports: ["8080:8080"]
+volumes:
+  rag_data:
