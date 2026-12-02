@@ -26,3 +26,17 @@ These are basic API tests, not live model evaluation. Manually test supported an
 
 ## Docker
 With Docker Desktop running and .env configured: `docker compose up --build`. Open http://localhost:8080. Run one project at a time because ports overlap.
+
+## Application Screenshots
+
+### Application Homepage
+![Homepage](screenshots/homepage.png)
+
+### AI-Powered RAG Answer with Source Citations
+![RAG Answer](screenshots/rag-answer.png)
+
+### FastAPI Swagger Documentation
+![Swagger API](screenshots/swagger.png)
+
+### Automated Testing Results
+![Pytest Results](screenshots/testing.png)
